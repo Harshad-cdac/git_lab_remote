@@ -1,0 +1,2 @@
+This is the fist text file
+The name of the file is info.txt
